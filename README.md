@@ -6,14 +6,6 @@
 
 Seven botanical scenes grown from hundreds of thousands of points and hair-thin lines, rendered live in WebGL. Lilies, roses, spider lilies, sunflowers, lavender, hydrangea and a mixed bouquet drift in the wind and unfurl into bloom whenever you switch flowers.
 
-One HTML file. No build step. No libraries. No assets to load.
-
-![Mixed bouquet](assets/hero.jpg)
-
-**Live demo:** https://YOUR-USERNAME.github.io/botanical-point-lines-studio/
-
-![The six single-flower scenes](assets/gallery.jpg)
-
 ## Features
 
 - **Seven procedurally generated scenes**: every petal, stamen, leaf and stem is built from math, not from images or 3D models.
